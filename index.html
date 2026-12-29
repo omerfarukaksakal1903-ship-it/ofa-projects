@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ÖFA Projects: Python projeleri, kaynak kodları, kurulum gereksinimleri ve indirmeler.">
+<title>ÖFA PROJECTS</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#top"><span class="brand-mark">Ö</span><span>ÖFA <b>PROJECTS</b><small>CODE • BUILD • CREATE</small></span></a><nav><a href="#projects">Projeler</a><a href="#about">Hakkında</a><a class="github" href="https://github.com/omerfarukaksakal1903-ship-it/ofa-projects" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
+<main id="top">
+<section class="hero"><div class="eyebrow"><i></i> KİŞİSEL YAZILIM ARŞİVİ</div><h1>Fikirler kod olur.<br><span>Projeler burada yaşar.</span></h1><p>Geliştirdiğimiz Python uygulamalarını keşfet. Kaynak kodlarını, kurulum gereksinimlerini ve proje notlarını tek yerde bul.</p><a class="primary" href="#projects">Projeleri keşfet <span>↓</span></a><div class="hero-meta"><span><b id="projectCount">0</b> proje kaydı</span><span><b id="sourceCount">0</b> indirilebilir kaynak</span><span>Ücretsiz ve açık erişim</span></div><div class="orb orb1"></div><div class="orb orb2"></div></section>
+<section class="projects-section" id="projects"><div class="section-head"><div><div class="eyebrow">ARŞİV</div><h2>Projeler</h2><p>Bir projeyi ara veya kategorisine göre filtrele.</p></div><div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Proje ara..."></div></div>
+<div class="filters" id="filters"><button class="filter active" data-filter="all">Tümü</button><button class="filter" data-filter="browser">Tarayıcı</button><button class="filter" data-filter="ai">Yapay zekâ</button><button class="filter" data-filter="utility">Araçlar</button><button class="filter" data-filter="planned">Taslak projeler</button></div>
+<div class="grid" id="grid"></div><div class="empty hidden" id="empty">Bu aramayla eşleşen proje bulunamadı.</div></section>
+<section class="about" id="about"><div><div class="eyebrow">ÖFA PROJECTS HAKKINDA</div><h2>Tek merkez.<br><span>Bütün çalışmalar.</span></h2></div><div class="about-copy"><p>Bu arşiv, ÖFA çatısı altında geliştirilen ve planlanan yazılım projelerini bir araya getirir. Kaynak kodu arşivde bulunan projelerde indirme bağlantısı ve kurulum bilgileri sunulur.</p><p><b>Şeffaflık notu:</b> Eski sohbetlerde konuşulmuş ancak kaynak dosyası arşivde bulunmayan projeler taslak olarak gösterilir. İndirme bağlantısı varmış gibi davranılmaz.</p></div></section>
+</main><footer><a class="brand" href="#top"><span class="brand-mark">Ö</span><span>ÖFA <b>PROJECTS</b><small>MADE WITH PYTHON</small></span></a><span>© <span id="year"></span> ÖFA Projects</span><a href="https://github.com/omerfarukaksakal1903-ship-it" target="_blank" rel="noopener">GitHub profili ↗</a></footer>
+<div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-backdrop" data-close="1"></div><article class="modal-card"><button class="close" id="closeModal" aria-label="Kapat">×</button><div id="modalBody"></div></article></div>
+<script src="projects.js"></script><script src="app.js"></script>
+</body></html>
